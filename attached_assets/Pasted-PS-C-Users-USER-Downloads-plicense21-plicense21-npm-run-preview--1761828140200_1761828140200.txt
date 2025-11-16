@@ -1,0 +1,59 @@
+PS C:\Users\USER\Downloads\plicense21\plicense21> npm run preview                                                      
+
+> license-procurement-system@1.0.0 preview
+> vite preview --host 0.0.0.0 --port 5000
+
+NODE_ENV=production is not supported in the .env file. Only NODE_ENV=development is supported to create a development build of your project. If you need to set process.env.NODE_ENV, you can set it in the Vite config instead.
+Port 5000 is in use, trying another one...
+  ➜  Local:   http://localhost:5001/
+  ➜  Network: http://192.168.137.1:5001/
+  ➜  Network: http://192.168.1.52:5001/
+  ➜  press h + enter to show help
+Sending Request to the Target: GET /api/licenses
+proxy error Error: connect ECONNREFUSED 127.0.0.1:8000
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1555:16) {
+  errno: -4078,
+  code: 'ECONNREFUSED',
+  syscall: 'connect',
+  address: '127.0.0.1',
+  port: 8000
+}
+6:11:02 pm [vite] http proxy error: /api/licenses
+Error: connect ECONNREFUSED 127.0.0.1:8000
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1555:16)
+Sending Request to the Target: GET /api/licenses
+proxy error Error: connect ECONNREFUSED 127.0.0.1:8000
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1555:16) {
+  errno: -4078,
+  code: 'ECONNREFUSED',
+  syscall: 'connect',
+  address: '127.0.0.1',
+  port: 8000
+}
+6:11:02 pm [vite] http proxy error: /api/licenses
+Error: connect ECONNREFUSED 127.0.0.1:8000
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1555:16) (x2)
+Sending Request to the Target: GET /api/notification-settings
+proxy error Error: connect ECONNREFUSED 127.0.0.1:8000
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1555:16) {
+  errno: -4078,
+  code: 'ECONNREFUSED',
+  syscall: 'connect',
+  address: '127.0.0.1',
+  port: 8000
+}
+6:11:04 pm [vite] http proxy error: /api/notification-settings
+Error: connect ECONNREFUSED 127.0.0.1:8000
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1555:16)
+Sending Request to the Target: GET /api/licenses
+proxy error Error: connect ECONNREFUSED 127.0.0.1:8000
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1555:16) {
+  errno: -4078,
+  code: 'ECONNREFUSED',
+  syscall: 'connect',
+  address: '127.0.0.1',
+  port: 8000
+}
+6:11:17 pm [vite] http proxy error: /api/licenses
+Error: connect ECONNREFUSED 127.0.0.1:8000
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1555:16)
